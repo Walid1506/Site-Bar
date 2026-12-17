@@ -1,0 +1,8 @@
+# Fichiers système
+.DS_Store
+._*
+Thumbs.db
+
+# Dossiers d'éditeurs
+.vscode/
+.idea/
